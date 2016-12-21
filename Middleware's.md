@@ -24,6 +24,7 @@ Route::group(['middleware' => 'permissions.overseer'], function () {
         // Uses Overseer Middleware
     });
 });
+```
 
 # UserHasProfile
 ***
