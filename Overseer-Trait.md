@@ -50,7 +50,7 @@ Auth::user()->revokeProfile(1);
 # syncProfile($profileId)
 ***
 
-Syncs the given profile(s) with thee user.
+Syncs the given profile(s) with the user.
 
 ```php
 Auth::user()->syncProfile(1);
