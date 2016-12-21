@@ -9,5 +9,10 @@ Route::get('user/profile', 'UserController@showProfile')
 or
 
 ```php
-Route::get('user/profile', ['uses' => 'UserController@showProfile', 'as' => 'user.showprofile']);
+Route::get('user/profile', 
+    [
+        'uses' => 'UserController@showProfile', 
+        'as' => 'user.showprofile'
+    ]
+);
 ```
