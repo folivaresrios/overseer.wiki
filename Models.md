@@ -10,7 +10,7 @@
 
 ## getPermissions()
 
-return permissions assing to profile
+Return permissions assing to profile
 
 ```php
 $profile = Profile::findOrFail(1);
