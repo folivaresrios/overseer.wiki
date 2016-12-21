@@ -9,6 +9,7 @@ This methods are available from you User Model
 * isAuthorized($permission)
 * hasProfile($name)
 * getPermissions()
+* isActivePermission($permission)
 
 # profiles()
 ***
@@ -89,6 +90,15 @@ Check if user has the given profile.
 
 ```php
 Auth::user()->hasProfile('admin');
+```
+
+# isActivePermission($permission)
+***
+
+Check if permission is active.
+
+```php
+Auth::user()->isActivePermission('HomeController@index');
 ```
 
 
