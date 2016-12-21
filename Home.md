@@ -1,9 +1,9 @@
 # Introduction
 
-Overseer provides a simple profile-based permissions system to Laravel's built in Auth system. Overseer provides support for the following ACL structure:
+Overseer provides a simple profile-based permissions system to Laravel's built in Auth system with Routing Laravel Features as permissions. Overseer provides support for the following ACL structure:
 
-- Every user can have zero or more profiles.
-- Every profile can have zero or more permissions.
+- User can have zero or more profiles.
+- Profile can have zero or more permissions.
 
 Permissions are then inherited to the user through the user's assigned profiles.
 
