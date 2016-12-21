@@ -82,7 +82,7 @@ $profile->save();
 ## assignProfile($profileId)
 ***
 
-Assigns the given profile to the permission.
+Assigns the given permission to the profile.
 
 ```php
 $permission= Permission::findOrFail(1);
@@ -93,7 +93,7 @@ $permission->save();
 ## revokeProfile($profileId)
 ***
 
-Revokes the given profile from the permission.
+Revokes the given permission from the profile.
 
 ```php
 $permission= Permission::findOrFail(1);
@@ -104,7 +104,7 @@ $permission->save();
 ## syncProfile($profileId)
 ***
 
-Syncs the given profile(s) with the permission.
+Syncs the given permission(s) with the profile.
 
 ```php
 $permission= Permission::findOrFail(1);
@@ -115,7 +115,7 @@ $permission->save();
 ## revokeAllProfiles()
 ***
 
-Revoke all profiles from the permission.
+Revoke all permission from the profile.
 
 ```php
 $permission= Permission::findOrFail(1);
