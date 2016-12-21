@@ -8,9 +8,9 @@ Overseer provides a custom template methods to keep simple your code.
 
 ```
 @authorized('HomeController@index')
-    //do whatever
+    do whatever
 @else
-    //do something else
+    do something else
 @endauthorized
 ```
 
@@ -19,8 +19,8 @@ Overseer provides a custom template methods to keep simple your code.
 
 ```
 @profile('admin')
-    //do whatever
+    do whatever
 @else
-    //do something else
+    do something else
 @endauthorized
 ```
