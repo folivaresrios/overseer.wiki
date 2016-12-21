@@ -12,7 +12,7 @@ Check if user has the given permissions.
 ```php
 if(Overseer::isAuthorized('HomeController@index'))
 {
-    do whatever
+    //do whatever
 }
 ```
 
@@ -24,7 +24,7 @@ Check if user is assigned the given profile.
 ```php
 if(Overseer::hasProfile('admin'))
 {
-    do whatever
+    //do whatever
 }
 
 ```
