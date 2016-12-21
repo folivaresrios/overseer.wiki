@@ -1,5 +1,8 @@
 Overseer provides a custom template methods to keep simple your code.
 
+* authorized($permission)
+* profile($permission)
+
 #authorized($permission)
 ***
 
