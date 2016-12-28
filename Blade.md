@@ -22,5 +22,5 @@ Overseer provides a custom template methods to keep simple your code.
     do whatever
 @else
     do something else
-@endauthorized
+@endprofile
 ```
