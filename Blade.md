@@ -14,7 +14,7 @@ Overseer provides a custom template methods to keep simple your code.
 @endauthorized
 ```
 
-#profile($permission)
+#profile($profile)
 ***
 
 ```
