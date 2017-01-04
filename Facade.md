@@ -16,7 +16,7 @@ if(Overseer::isAuthorized('HomeController@index'))
 }
 ```
 
-# hasProfile($permission)
+# hasProfile($profile)
 ***
 
 Check if user is assigned the given profile.
