@@ -14,13 +14,13 @@ Overseer provides a custom template methods to keep simple your code.
 @endauthorized
 ```
 
-#profile($profile)
+#role($profile)
 ***
 
 ```
-@profile('admin')
+@role('admin')
     do whatever
 @else
     do something else
-@endprofile
+@endrole
 ```
