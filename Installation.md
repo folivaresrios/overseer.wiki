@@ -49,7 +49,7 @@ Add the following middleware to the $routeMiddleware array in app/Http/Kernel.ph
 ```php
 protected $routeMiddleware = [
     //...
-    'profile.overseer' => \KissDev\Overseer\Middleware\UserHasProfile::class,
+    'role.overseer' => \KissDev\Overseer\Middleware\UserHasProfile::class,
     'permissions.overseer' => \KissDev\Overseer\Middleware\UserHasPermission::class,
     //...
 ];
