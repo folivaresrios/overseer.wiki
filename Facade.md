@@ -22,7 +22,7 @@ if(Overseer::isAuthorized('HomeController@index'))
 Check if user is assigned the given profile.
 
 ```php
-if(Overseer::hasProfile('admin'))
+if(Overseer::hasRole('admin'))
 {
     //do whatever
 }
