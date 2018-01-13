@@ -1,124 +1,107 @@
 # Profile
 ***
 
-* getPermissions()
 * isAuthorized($permission)
 * assignProfile($profileId)
 * revokeProfile($profileId)
 * syncProfiles($profilesId)
 * revokeAllProfiles()
 
-## getPermissions()
-
-Return permissions assing to profile
-
-```php
-$profile = Profile::findOrFail(1);
-$myPermissions = $permission->getPermission();
-```
-
 ## isAuthorized($permission)
 ***
 
-Check if profile has the given permission.
+Check if role has the given permission.
 
 ```php
-$profile = Profile::findOrFail(1);
-$profile->isAuthorized('HomeController@index');
+$role = Role::findOrFail(1);
+$role->isAuthorized('HomeController@index');
 ```
 
-## assignProfile($profileId)
+## assignRole($roleId)
 ***
 
-Assigns the given profile to the permission.
+Assigns the given role to the permission.
 
 ```php
-$profile = Profile::findOrFail(1);
-$profile->assignProfile(1);
-$profile->save();
+$role = Role::findOrFail(1);
+$role->assignRole(1);
 ```
 
-## revokeProfile($profileId)
+## revokeRole($roleId)
 ***
 
-Revokes the given profile from the permission.
+Revokes the given role from the permission.
 
 ```php
-$profile = Profile::findOrFail(1);
-$profile->revokeProfile(1);
-$profile->save();
+$role = Role::findOrFail(1);
+$role->revokeRole(1);
 ```
 
-## syncProfile($profileId)
+## syncRole($roleId)
 ***
 
-Syncs the given profile(s) with the permission.
+Syncs the given role(s) with the permission.
 
 ```php
-$profile = Profile::findOrFail(1);
-$profile->syncProfile(1);
-$profile->save();
+$role = Role::findOrFail(1);
+$role->syncRole(1);
 ```
 
-## revokeAllProfiles()
+## revokeAllRoles()
 ***
 
-Revoke all profiles from the permission.
+Revoke all roles from the permission.
 
 ```php
-$profile = Profile::findOrFail(1);
-$profile->revokeAllPermission();
-$profile->save();
+$role = Role::findOrFail(1);
+$role->revokeAllRole();
 ```
 
 # Permission
 ***
 
-* assignProfile($profileId)
-* revokeProfile($profileId)
-* syncProfiles($profilesId)
-* revokeAllProfiles()
+* assignRole($profileId)
+* revokeRole($profileId)
+* syncRoles($profilesId)
+* revokeAllRoles()
 
-## assignProfile($profileId)
+## assignRole($roleId)
 ***
 
-Assigns the given permission to the profile.
+Assigns the given permission to the role.
 
 ```php
 $permission= Permission::findOrFail(1);
-$permission->assignProfile(1);
-$permission->save();
+$permission->assignRole(1);
 ```
 
-## revokeProfile($profileId)
+## revokeRole($roleId)
 ***
 
-Revokes the given permission from the profile.
+Revokes the given permission from the role.
 
 ```php
 $permission= Permission::findOrFail(1);
-$permission->revokeProfile(1);
-$permission->save();
+$permission->revokeRole(1);
 ```
 
-## syncProfile($profileId)
+## syncRole($role)
 ***
 
-Syncs the given permission(s) with the profile.
+Syncs the given permission(s) with the role.
 
 ```php
 $permission= Permission::findOrFail(1);
-$permission->syncProfile(1);
-$permission->save();
+$permission->syncRole(1);
 ```
 
-## revokeAllProfiles()
+## revokeAllRoles()
 ***
 
-Revoke all permission from the profile.
+Revoke all permission from the roles.
 
 ```php
 $permission= Permission::findOrFail(1);
-$permission->revokeAllPermission();
+$permission->revokeAllRoles();
 $permission->save();
 ```
