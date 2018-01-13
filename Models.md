@@ -1,11 +1,11 @@
-# Profile
+# Role
 ***
 
 * isAuthorized($permission)
-* assignProfile($profileId)
-* revokeProfile($profileId)
-* syncProfiles($profilesId)
-* revokeAllProfiles()
+* assignPermission($permissionId)
+* revokePermission($permissionId)
+* syncPermissions($permissionId)
+* revokeAllPermissions()
 
 ## isAuthorized($permission)
 ***
@@ -17,44 +17,44 @@ $role = Role::findOrFail(1);
 $role->isAuthorized('HomeController@index');
 ```
 
-## assignRole($roleId)
+## assignPermission($permissionId)
 ***
 
 Assigns the given role to the permission.
 
 ```php
 $role = Role::findOrFail(1);
-$role->assignRole(1);
+$role->assignPermission(1);
 ```
 
-## revokeRole($roleId)
+## revokePermission($permissionId)
 ***
 
 Revokes the given role from the permission.
 
 ```php
 $role = Role::findOrFail(1);
-$role->revokeRole(1);
+$role->revokePermission(1);
 ```
 
-## syncRole($roleId)
+## syncPermissions($permissionId)
 ***
 
 Syncs the given role(s) with the permission.
 
 ```php
 $role = Role::findOrFail(1);
-$role->syncRole(1);
+$role->syncPermissions(1);
 ```
 
-## revokeAllRoles()
+## revokeAllPermissions()
 ***
 
 Revoke all roles from the permission.
 
 ```php
 $role = Role::findOrFail(1);
-$role->revokeAllRole();
+$role->revokeAllPermissions();
 ```
 
 # Permission
