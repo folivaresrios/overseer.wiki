@@ -26,7 +26,7 @@ Route::group(['middleware' => 'permissions.overseer'], function () {
 });
 ```
 
-# UserHasProfile
+# UserHasRole
 ***
 
 this middleware need one parameters and it's a name of profile.
@@ -34,7 +34,7 @@ this middleware need one parameters and it's a name of profile.
 ## How to use?
 
 ```php
-Route::get('company', ['middleware' => 'profile.overseer:admin', function () {
+Route::get('company', ['middleware' => 'role.overseer:admin', function () {
     return view('company.admin');
 }]);
 ```
