@@ -7,7 +7,7 @@ Add the plugin to your project's `composer.json` - something like this:
 ```javascript
 {
   "require": {
-    "folivaresrios/overseer": "^1.0"
+    "folivaresrios/overseer": "^1.1"
   }
 }
 ```
